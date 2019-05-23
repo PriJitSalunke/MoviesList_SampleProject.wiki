@@ -14,7 +14,7 @@
 
 ![Sort by ratings](https://github.com/PriJitSalunke/MoviesList_SampleProject/blob/master/Screenshots/device-2019-05-23-115235-%20sort%20by%20rating.png)
 
-![sort by date](https://github.com/PriJitSalunke/MoviesList_SampleProject/blob/master/Screenshots/device-2019-05-23-115300%20-%20sort%20by%20date.png)
+![Sort By date](https://github.com/PriJitSalunke/MoviesList_SampleProject/blob/master/Screenshots/device-2019-05-23-115300%20-%20sort%20by%20date.png)
 
 ![movie details](https://github.com/PriJitSalunke/MoviesList_SampleProject/blob/master/Screenshots/device-2019-05-23-122850%20-%20details.png)
 
